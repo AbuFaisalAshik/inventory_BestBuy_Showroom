@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="brand_red">#D32F2F</color>
+    <color name="brand_red_dark">#B71C1C</color>
+    <color name="brand_red_soft">#FFEBEE</color>
+    <color name="stock_green">#1B873F</color>
+    <color name="stock_green_soft">#E8F5E9</color>
+    <color name="surface_bg">#F6F7F9</color>
+    <color name="card_bg">#FFFFFF</color>
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#5F6368</color>
+    <color name="border_light">#E0E3E7</color>
+    <color name="white">#FFFFFF</color>
+</resources>

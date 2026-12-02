@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PRG Inventory Pro</string>
+    <string name="sign_in">Sign In</string>
+    <string name="user_id">User ID</string>
+    <string name="password">Password</string>
+    <string name="remember_me">Remember me</string>
+    <string name="select_store">Select Store</string>
+    <string name="search_hint">Scan or type Code / Barcode / Name</string>
+    <string name="scan_barcode">Scan</string>
+    <string name="sync_items">Sync</string>
+    <string name="report">Report</string>
+    <string name="good_qty">Good Qty</string>
+    <string name="bad_qty">Bad Qty</string>
+    <string name="save_stock">Update Stock</string>
+</resources>
